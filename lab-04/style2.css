@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#bold_text {
+    font-weight: 700;
+}
+
+#underline_text{
+    text-decoration: underline;
+}
+
+#crossed_text{
+    text-decoration: line-through;
+}
+
+#marked_text {
+    background-color: yellow;
+}
+
+.heading {
+    text-align: center;
+    color: red;
+}
+
+.heading2 {
+    font-style: italic;
+    font-weight: 700;
+    text-align: center;
+}
+
+.ending {
+    text-align: center;
+    font-style: italic;
+    font-family: Comic Sans MS;
+}
+
+hr {
+    border: none;
+    height: 4px;
+    background-color: green;
+    width: 50%;
+    margin: 20px auto;
+}

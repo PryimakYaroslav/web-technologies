@@ -1,0 +1,27 @@
+a {
+    color: #8000FF;
+}
+
+.list_name {
+    color: #008000;
+}
+
+.square_mark {
+    list-style-type: square;
+}
+
+.picture_mark {
+    list-style-image: url('free-icon-checkmark-16703458.png');
+}
+
+ul ul {
+    list-style-type: none;
+}
+
+.square_mark a {
+    text-decoration: none;
+}
+
+ol {
+    list-style-position: inside;
+}

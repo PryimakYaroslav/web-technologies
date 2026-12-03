@@ -1,0 +1,42 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    line-height: 40px;
+}
+
+p {
+    color: green;
+    text-align: center;
+}
+
+div {
+    text-align: justify;
+}
+
+.text_red {
+    color: red;
+}
+
+.text_nowrap {
+    white-space: nowrap;
+}
+
+.text_shadow {
+    text-shadow: 5px -5px 3px red ;
+}
+
+#second_paragraph {
+    font-style: italic;
+    font-weight: 700;
+}
+
+#block1 {
+    text-decoration: line-through;
+    text-transform: uppercase;
+    text-indent: 50px;
+}
+
+#block2 {
+    letter-spacing: 30px;
+    word-spacing: 50px;
+}
