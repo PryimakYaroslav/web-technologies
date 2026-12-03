@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 5</title>
+    <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+
+    <h2>1. box-sizing</h2>
+    <div class="box-container">
+        <div>Блок 1 (content-box)<br>Загальна ширина: 350px</div>
+        <div>Блок 2 (border-box)<br>Загальна ширина: 300px</div>
+    </div>
+
+    <h2>2. overflow</h2>
+    <div class="overflow-container">
+        <div>overflow: visible. Цей текст дуже довгий і він буде виходити за межі блоку, оскільки значення visible не обрізає його і не створює смуги прокрутки.</div>
+        <div>overflow: hidden. Цей текст дуже довгий, але все зайве буде приховано, і користувач не зможе побачити текст, який не помістився у висоту блоку.</div>
+        <div>overflow: scroll. Цей текст дуже довгий, і тут з'являються смуги прокрутки незалежно від того, чи поміщається текст повністю, щоб можна було переглянути весь вміст.</div>
+        <div>overflow: auto. Цей текст дуже довгий, і смуги прокрутки з'являються автоматично лише тоді, коли текст перевищує максимальну висоту блоку.</div>
+    </div>
+
+    <h2>3. display (меню)</h2>
+    <ul>
+        <li><a href="#">Головна</a></li>
+        <li><a href="#">Про нас</a></li>
+        <li><a href="#">Послуги</a></li>
+        <li class="hidden-item"><a href="#">Прихований (none)</a></li>
+        <li><a href="#">Контакти</a></li>
+    </ul>
+
+</body>
+</html>

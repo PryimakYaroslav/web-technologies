@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анкета користувача</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+  <h1 align="center">Анкета користувача</h1>
+
+  <form action="questionnaire.html" method="post" enctype="multipart/form-data">
+    <div class="form-container">
+
+      <fieldset>
+        <legend><strong>Особисті дані</strong></legend>
+        <p>
+          <label for="username">ПІБ (Текстове поле):</label><br>
+          <input type="text" id="username" placeholder="Введіть ваше ПІБ" required tabindex="1">
+        </p>
+
+        <p>
+          <label for="password">Пароль (6 символів, 1 велика, 1 мала літера, 1 цифра):</label><br>
+          <input type="password" id="password" placeholder="Пароль"
+               pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6}" required tabindex="2">
+        </p>
+
+        <p>
+          <label for="email">Email (з вимкненим автозаповненням):</label><br>
+          <input type="email" id="email" placeholder="example@domain.com"
+               autocomplete="off" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required tabindex="3">
+        </p>
+
+        <p>
+          <label for="phone">Мобільний номер (+380...):</label><br>
+          <input type="tel" id="phone" placeholder="+380XXXXXXXXX"
+               pattern="^\+380\d{9}$" required tabindex="4">
+        </p>
+
+        <p>
+          <label for="birthdate">Дата народження:</label><br>
+          <input type="date" id="birthdate" required tabindex="5">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Вибір варіантів та опитування</strong></legend>
+
+        <p>
+          <strong>Рівень освіти:</strong><br>
+          <label><input type="radio" name="education" value="middle" tabindex="6"> Середня</label><br>
+          <label><input type="radio" name="education" value="bachelor" tabindex="7"> Бакалавр</label><br>
+          <label><input type="radio" name="education" value="master" tabindex="8"> Магістр</label>
+        </p>
+
+        <p>
+          <strong>Форма навчання:</strong><br>
+          <label><input type="radio" name="form" value="day" checked tabindex="9"> Денна (За замовчуванням)</label><br>
+          <label><input type="radio" name="form" value="extramural" tabindex="10"> Заочна</label><br>
+          <label><input type="radio" name="form" value="distance" tabindex="11"> Дистанційна</label>
+        </p>
+
+        <p>
+          <strong>Ваші хобі (Checkbox з 4 значеннями):</strong><br>
+          <label><input type="checkbox" value="programming" tabindex="12"> Програмування</label><br>
+          <label><input type="checkbox" value="chess" tabindex="13"> Шахи</label><br>
+          <label><input type="checkbox" value="fishing" tabindex="14"> Риболовля</label><br>
+          <label><input type="checkbox" value="sports" tabindex="15"> Спорт</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Списки вибору</strong></legend>
+
+        <p>
+          <label for="city">Оберіть місто:</label><br>
+          <select id="city" name="city" tabindex="16">
+            <option value="kyiv">Київ</option>
+            <option value="lviv">Львів</option>
+            <option value="chernivtsi" selected>Чернівці (За замовчуванням)</option>
+            <option value="odesa">Одеса</option>
+            <option value="kharkiv">Харків</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="languages">Мови програмування:</label><br>
+          <select id="languages" name="languages" multiple size="4" tabindex="17">
+            <option value="cpp">C++</option>
+            <option value="java">Java</option>
+            <option value="html">HTML/CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="python">Python</option>
+            <option value="sql">SQL</option>
+          </select>
+        </p>
+        
+        <p>
+          <label for="categories">Категорії предметів:</label><br>
+          <select id="categories" name="categories" tabindex="18">
+            <optgroup label="Розробка">
+              <option value="cpp_dev">C++ Dev</option>
+              <option value="java_dev">Java Dev</option>
+              <option value="web_dev">Web Dev</option>
+            </optgroup>
+            <optgroup label="Дизайн">
+              <option value="figma">Figma UI</option>
+              <option value="ux">UX Research</option>
+              <option value="graphic">Графіка</option>
+            </optgroup>
+            <optgroup label="Мережі та ОС">
+              <option value="cisco">Cisco Packet Tracer</option>
+              <option value="linux">Linux / Manjaro</option>
+              <option value="wireshark">Wireshark</option>
+            </optgroup>
+            <optgroup label="Бази даних">
+              <option value="er_diagram">ER-діаграми</option>
+              <option value="sql_admin">SQL Адміністрування</option>
+              <option value="norm">Нормалізація</option>
+            </optgroup>
+          </select>
+        </p>
+
+        <p>
+          <label for="browser">Улюблений браузер:</label><br>
+          <input list="browsers" id="browser" name="browser" placeholder="Оберіть або введіть..." tabindex="19">
+          <datalist id="browsers">
+            <option value="Google Chrome">
+            <option value="Mozilla Firefox">
+            <option value="Microsoft Edge">
+            <option value="Opera">
+            <option value="Safari">
+          </datalist>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Додаткова інформація та файли</strong></legend>
+
+        <p>
+          <label for="about">Розповісти про себе (textarea):</label><br>
+          <textarea id="about" rows="4" placeholder="Напишіть декілька слів про себе..." tabindex="20"></textarea>
+        </p>
+
+        <p>
+          <label for="audio_files">Завантажити аудіо-файли (тільки аудіо, більше одного):</label><br>
+          <input type="file" id="audio_files" name="audio_files[]" accept="audio/*" multiple tabindex="21">
+        </p>
+
+        <p class="buttons-group">
+          <input type="submit" value="Надіслати форму" tabindex="22" class="btn-submit">
+          <input type="reset" value="Очистити форму" tabindex="23" class="btn-reset">
+        </p>
+      </fieldset>
+
+    </div>
+  </form>
+
+  <br><br>
+  <p align="center"><a href="first_task.html">Повернутись на головну</a></p>
+</body>
+</html>
