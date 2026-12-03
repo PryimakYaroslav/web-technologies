@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета користувача</title>
+</head>
+<body>
+
+    <h1>Анкета користувача</h1>
+
+    <form action="" method="post" enctype="multipart/form-data">
+
+        <!-- БЛОК 1: Основні дані -->
+        <fieldset>
+            <legend>Основні дані</legend>
+
+            <div>
+                <label for="username">Ім'я:</label><br>
+                <input type="text" id="username" name="username" value="John Doe" placeholder="Введіть ваше ім'я" required tabindex="1">
+            </div><br>
+
+            <div>
+                <label for="password">Пароль (6 символів, 1 велика, 1 мала літера, 1 цифра):</label><br>
+                <input type="password" id="password" name="password" value="Abc123" placeholder="Введіть пароль" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" required tabindex="2">
+            </div><br>
+
+            <div>
+                <label for="email">Електронна пошта:</label><br>
+                <input type="email" id="email" name="email" value="test@example.com" placeholder="example@domain.com" autocomplete="off" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required tabindex="3">
+            </div><br>
+
+            <div>
+                <label for="phone">Мобільний номер:</label><br>
+                <input type="tel" id="phone" name="phone" value="+380501234567" placeholder="+380XXXXXXXXX" pattern="^\+?[0-9]{10,13}$" required tabindex="4">
+            </div><br>
+
+            <div>
+                <label for="birthdate">Дата народження:</label><br>
+                <input type="date" id="birthdate" name="birthdate" value="2000-01-01" tabindex="5">
+            </div><br>
+
+            <div>
+                <label for="bio">Про себе:</label><br>
+                <textarea id="bio" name="bio" placeholder="Розкажіть коротко про себе..." tabindex="6">Студентка третього курсу.</textarea>
+            </div>
+        </fieldset>
+
+        <!-- БЛОК 2: Вподобання -->
+        <fieldset>
+            <legend>Вподобання</legend>
+
+            <p>Ваш досвід програмування:</p>
+            <div>
+                <input type="radio" id="exp1" name="experience" value="beginner" tabindex="7">
+                <label for="exp1">Початківець</label>
+            </div>
+            <div>
+                <input type="radio" id="exp2" name="experience" value="intermediate" tabindex="8">
+                <label for="exp2">Середній</label>
+            </div>
+            <div>
+                <input type="radio" id="exp3" name="experience" value="advanced" tabindex="9">
+                <label for="exp3">Професіонал</label>
+            </div>
+
+            <p>Форма навчання:</p>
+            <div>
+                <input type="radio" id="form1" name="study_form" value="full-time" tabindex="10">
+                <label for="form1">Денна</label>
+            </div>
+            <div>
+                <input type="radio" id="form2" name="study_form" value="part-time" checked tabindex="11">
+                <label for="form2">Заочна</label>
+            </div>
+            <div>
+                <input type="radio" id="form3" name="study_form" value="distance" tabindex="12">
+                <label for="form3">Дистанційна</label>
+            </div>
+
+            <p>Якими мовами програмування володієте?</p>
+            <div>
+                <input type="checkbox" id="lang1" name="languages" value="html" tabindex="13">
+                <label for="lang1">HTML/CSS</label>
+            </div>
+            <div>
+                <input type="checkbox" id="lang2" name="languages" value="js" tabindex="14">
+                <label for="lang2">JavaScript</label>
+            </div>
+            <div>
+                <input type="checkbox" id="lang3" name="languages" value="python" tabindex="15">
+                <label for="lang3">Python</label>
+            </div>
+            <div>
+                <input type="checkbox" id="lang4" name="languages" value="java" tabindex="16">
+                <label for="lang4">Java</label>
+            </div>
+        </fieldset>
+
+        <!-- БЛОК 3: Випадні списки та підказки -->
+        <fieldset>
+            <legend>Додаткові параметри</legend>
+
+            <div>
+                <label for="course">Оберіть курс:</label><br>
+                <select id="course" name="course" tabindex="17">
+                    <option value="1" name="course_val" value="1">1 курс</option>
+                    <option value="2" name="course_val" value="2">2 курс</option>
+                    <option value="3" name="course_val" value="3" selected>3 курс</option>
+                    <option value="4" name="course_val" value="4">4 курс</option>
+                    <option value="5" name="course_val" value="5">5 курс (Магістратура)</option>
+                </select>
+            </div><br>
+
+            <div>
+                <label for="days">Зручні дні тижня для занять (утримуйте Ctrl для вибору кількох):</label><br>
+                <select id="days" name="days" multiple size="4" tabindex="18">
+                    <option value="mon" name="day_val" value="mon">Понеділок</option>
+                    <option value="tue" name="day_val" value="tue">Вівторок</option>
+                    <option value="wed" name="day_val" value="wed">Середа</option>
+                    <option value="thu" name="day_val" value="thu">Четвер</option>
+                    <option value="fri" name="day_val" value="fri">П'ятниця</option>
+                    <option value="sat" name="day_val" value="sat">Субота</option>
+                </select>
+            </div><br>
+
+            <div>
+                <label for="faculty">Факультет та спеціальність:</label><br>
+                <select id="faculty" name="specialty" tabindex="19">
+                    <optgroup label="ФІТ">
+                        <option value="121" name="spec_val" value="121">Інженерія програмного забезпечення</option>
+                        <option value="122" name="spec_val" value="122">Комп'ютерні науки</option>
+                        <option value="126" name="spec_val" value="126">Інформаційні системи</option>
+                    </optgroup>
+                    <optgroup label="ФЕН">
+                        <option value="051" name="spec_val" value="051">Економіка</option>
+                        <option value="072" name="spec_val" value="072">Фінанси</option>
+                        <option value="073" name="spec_val" value="073">Менеджмент</option>
+                    </optgroup>
+                    <optgroup label="ФЮЛ">
+                        <option value="081" name="spec_val" value="081">Право</option>
+                        <option value="262" name="spec_val" value="262">Правоохоронна діяльність</option>
+                        <option value="293" name="spec_val" value="293">Міжнародне право</option>
+                    </optgroup>
+                    <optgroup label="ФМФ">
+                        <option value="111" name="spec_val" value="111">Математика</option>
+                        <option value="113" name="spec_val" value="113">Прикладна математика</option>
+                        <option value="104" name="spec_val" value="104">Фізика</option>
+                    </optgroup>
+                </select>
+            </div><br>
+
+            <div>
+                <label for="city_choice">Ваше місто:</label><br>
+                <input list="cities" id="city_choice" name="city" value="Київ" placeholder="Почніть вводити місто..." tabindex="20">
+                <datalist id="cities">
+                    <option value="Київ">
+                    <option value="Львів">
+                    <option value="Харків">
+                    <option value="Одеса">
+                    <option value="Дніпро">
+                </datalist>
+            </div>
+        </fieldset>
+
+        <!-- БЛОК 4: Файли та кнопки -->
+        <fieldset>
+            <legend>Завантаження матеріалів</legend>
+
+            <div>
+                <label for="audio_files">Завантажте аудіо-файли (тільки .mp3, .wav тощо, можна кілька):</label><br>
+                <input type="file" id="audio_files" name="audio_files" accept="audio/*" multiple tabindex="21">
+            </div><br>
+
+            <div>
+                <button type="submit" name="submit_btn" value="send" tabindex="22">Надіслати</button>
+                <button type="reset" name="reset_btn" value="clear" tabindex="23">Очистити</button>
+            </div>
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
