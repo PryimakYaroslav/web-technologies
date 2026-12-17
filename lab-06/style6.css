@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 40px;
+    color: #666;
+}
+
+.popup-wrapper {
+    position: relative;
+}
+
+.popup-toggle,
+.more-toggle {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.popup-button {
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.popup-toggle:focus-visible + .popup-button,
+.more-toggle:focus-visible + .more-button {
+    outline: 2px solid #4285f4;
+}
+
+.popup-button:hover {
+    color: #4285f4;
+}
+
+.popup-toggle:checked + .popup-button {
+    color: #4285f4;
+}
+
+.popup {
+    position: absolute;
+    top: 50px;
+    right: -60px;
+    width: 320px;
+    padding: 15px;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 10px #ccc;
+    z-index: 10;
+
+    visibility: hidden;
+}
+
+.popup-toggle:checked ~ .popup {
+    visibility: visible;
+}
+
+.icons,
+.extra-icons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 95px;
+    color: #555;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.item span {
+    font-size: 32px;
+}
+
+.item:hover {
+    border-color: #ddd;
+    background: #f5f5f5;
+}
+
+.item:focus {
+    outline: 2px solid #4285f4;
+}
+
+.more-button {
+    display: block;
+    text-align: center;
+    background: #f1f1f1;
+    padding: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.more-button:hover {
+    background: #ddd;
+}
+
+.extra-icons {
+    display: none;
+    margin-top: 15px;
+}
+
+.more-toggle:checked ~ .extra-icons {
+    display: grid;
+}
+
+.popup:has(.more-toggle:checked) {
+    height: 400px;
+    overflow-y: auto;
+}
+
+.popup:focus {
+    outline: 2px solid #4285f4;
+}
+

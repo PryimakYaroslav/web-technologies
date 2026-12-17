@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.wrapper {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.top-row {
+  display: flex;
+  gap: 10px;
+}
+
+.block {
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  border: 2px solid #222;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.block-1 {
+  background-color: #00a651;
+  width: 130px;
+  height: 45px;
+  line-height: 41px;
+  cursor: pointer;
+}
+
+.block-3 {
+  background-color: #5b396a;
+  flex: 1;
+  height: 45px;
+  line-height: 41px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.block-2 {
+  background-color: #4a86e8;
+  width: 100%;
+  height: 110px;
+  line-height: 106px;
+  opacity: 0;
+  visibility: hidden;
+  cursor: pointer;
+}
+
+.wrapper:has(.block-1:hover) .block-2,
+.block-2:hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+.wrapper:has(.block-2:hover) .block-3 {
+  opacity: 1;
+  visibility: visible;
+}
